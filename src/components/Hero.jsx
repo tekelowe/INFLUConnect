@@ -13,7 +13,7 @@ export default function Hero() {
         <div className="hero-text">
           <div className="eyebrow">Grow your business with known creators and reach your audience</div>
           <h1 className="hero-title">Connect small businesses with the right influencers</h1>
-          <p className="hero-subtitle">Match with vetted creators, launch campaigns in days, and track results.</p>
+          <p className="hero-subtitle">Match with vetted creators, launch campaigns in days.</p>
           <div className="hero-ctas">
             <Button variant="primary" onClick={() => alert('Create your campaign...')}>Start a campaign</Button>
             <Button onClick={() => scrollTo('pricing')}>See pricing</Button>
